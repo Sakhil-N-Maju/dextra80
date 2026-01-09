@@ -5,6 +5,7 @@ import { EventsSection } from "@/components/events-section"
 import { VisualStory } from "@/components/visual-story"
 import { DateDisplay } from "@/components/date-display"
 import { ContactSection } from "@/components/contact-section"
+import { TeamSection } from "@/components/team-section"
 import { FooterSection } from "@/components/footer-section"
 
 export default function DextraPage() {
@@ -17,6 +18,7 @@ export default function DextraPage() {
       <VisualStory />
       <DateDisplay />
       <ContactSection />
+      <TeamSection />
       <FooterSection />
     </main>
   )

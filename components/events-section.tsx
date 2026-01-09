@@ -11,6 +11,11 @@ const events = [
     description: "Race against the clock in this fast-paced challenge. Complete quick tasks and games within 60 seconds to claim victory and showcase your speed and precision.",
     image: "/minute to win.jpeg",
   },
+  {
+    name: "DEAD LOCK",
+    description: "Navigate through complex scenarios where timing is everything. Break free from circular dependencies and resource conflicts in this ultimate concurrency challenge.",
+    image: "/dead lock.jpeg",
+  },
 ]
 
 export function EventsSection() {

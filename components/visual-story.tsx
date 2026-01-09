@@ -1,7 +1,15 @@
 export function VisualStory() {
   return (
-    <section className="relative py-24 px-4 bg-[#0a0a0a] vhs-effect">
+    <section id="story" className="relative py-24 px-4 bg-[#0a0a0a] vhs-effect">
       <div className="max-w-4xl mx-auto">
+        {/* Section heading */}
+        <h2
+          className="font-[var(--font-orbitron)] text-2xl md:text-3xl uppercase tracking-[0.2em] text-[#EFEFEF] neon-cyan mb-12 text-center"
+          style={{ fontFamily: "Orbitron, sans-serif" }}
+        >
+          EVENT GALLERY
+        </h2>
+
         {/* VHS frame grid */}
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
           {[1, 2, 3, 4, 5, 6].map((i) => (

@@ -1,8 +1,8 @@
 import Image from "next/image"
 
 const coordinators = [
-  { name: "Krishnaveni Anil", role: "Lead Coordinator", image: "/placeholder-user.jpg" },
-  { name: "Ajishmi", role: "Event Manager", image: "/placeholder-user.jpg" },
+  { name: "Mike", role: "Lead Coordinator", image: "/mike.png" },
+  { name: "Jully", role: "Event Manager", image: "/jully.png" },
 ]
 
 export function ContactSection() {
@@ -33,15 +33,13 @@ export function ContactSection() {
               className="flex flex-col items-center"
             >
               {/* Coordinator Image */}
-              <div className="relative w-48 h-48 mb-6 border-4 border-[#2B2B2B] hover:border-[#FF1F8F] transition-colors duration-300">
+              <div className="relative w-64 h-80 mb-6 border-4 border-[#2B2B2B] hover:border-[#FF1F8F] transition-colors duration-300 overflow-hidden">
                 <Image
                   src={coordinator.image}
                   alt={coordinator.name}
                   fill
-                  className="object-cover grayscale hover:grayscale-0 transition-all duration-300"
+                  className="object-contain grayscale hover:grayscale-0 transition-all duration-300"
                 />
-                {/* Pin decoration */}
-                <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-[#FF1F8F] border-2 border-[#0a0a0a]" />
               </div>
 
               {/* Coordinator Name */}
